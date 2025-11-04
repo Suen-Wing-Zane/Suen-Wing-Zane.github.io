@@ -1,0 +1,11 @@
+# robots.txt for 灵弈平台
+User-agent: *
+Allow: /
+
+# 允许搜索引擎索引
+Sitemap: /sitemap.xml
+
+# 不索引的页面（如果有）
+# Disallow: /admin/
+# Disallow: /api/
+

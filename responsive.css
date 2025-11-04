@@ -1,0 +1,3514 @@
+/* ========================================
+   灵弈系统 - 全面响应式设计
+   适配屏幕：320px - 3840px
+   ======================================== */
+
+/* ========================================
+   1. 超大屏幕 (2K及以上 >= 1921px)
+   ======================================== */
+@media (min-width: 1921px) {
+    :root {
+        --container-max-width: 1800px;
+        --content-padding: 60px;
+    }
+    
+    .main-content {
+        max-width: 1800px;
+        padding: 0 80px 60px 80px;
+    }
+    
+    .home-hero {
+        padding: 100px 40px 80px;
+    }
+    
+    .hero-title {
+        font-size: 56px;
+        letter-spacing: 16px;
+    }
+    
+    .daily-quote {
+        font-size: 18px;
+        max-width: 900px;
+        padding: 20px 40px;
+    }
+    
+    .home-content-grid {
+        gap: 50px;
+    }
+    
+    .nav-circle {
+        width: 52px;
+        height: 52px;
+    }
+    
+    .nav-circle svg {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .sidebar-nav {
+        left: 40px;
+    }
+}
+
+/* ========================================
+   2. 大屏幕 (桌面 1441px - 1920px)
+   ======================================== */
+@media (min-width: 1441px) and (max-width: 1920px) {
+    .main-content {
+        max-width: 1600px;
+        padding: 0 100px 40px 100px;
+    }
+    
+    .home-content-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+    }
+}
+
+/* ========================================
+   3. 标准桌面 (1201px - 1440px)
+   ======================================== */
+@media (min-width: 1201px) and (max-width: 1440px) {
+    .main-content {
+        padding: 0 80px 40px 80px;
+    }
+    
+    .hero-title {
+        font-size: 40px;
+        letter-spacing: 10px;
+    }
+    
+    .daily-quote {
+        font-size: 13px;
+        padding: 14px 28px;
+    }
+    
+    .home-content-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 25px;
+    }
+    
+    .top3-card {
+        width: 180px;
+    }
+    
+    .ranking-item {
+        padding: 12px 16px;
+    }
+}
+
+/* ========================================
+   4. 小型桌面/大平板 (1025px - 1200px)
+   ======================================== */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .main-content {
+        padding: 0 60px 40px 60px;
+    }
+    
+    .hero-title {
+        font-size: 38px;
+        letter-spacing: 8px;
+    }
+    
+    .daily-quote {
+        font-size: 13px;
+        max-width: 600px;
+        padding: 12px 24px;
+    }
+    
+    .home-content-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+    }
+    
+    .top3-section {
+        gap: 15px;
+    }
+    
+    .top3-card {
+        width: 160px;
+    }
+    
+    .rankings-list {
+        padding: 12px;
+    }
+    
+    .assistant-panel {
+        padding: 18px;
+    }
+    
+    /* 学习中心适配 */
+    .learning-top-section {
+        gap: 20px;
+    }
+    
+    .package-book-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    /* 座位管理适配 */
+    .seat-grid {
+        grid-template-columns: repeat(7, 1fr);
+        gap: 12px;
+    }
+    
+    .monitor-window {
+        height: 240px;
+    }
+}
+
+/* ========================================
+   5. 平板横屏 (769px - 1024px)
+   ======================================== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .sidebar-nav {
+        left: 15px;
+        transform: translateY(-50%) scale(0.95);
+    }
+    
+    .nav-circle {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .nav-circle svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .main-content {
+        padding: 0 40px 40px 40px;
+    }
+    
+    .hero-title {
+        font-size: 36px;
+        letter-spacing: 6px;
+    }
+    
+    .daily-quote {
+        font-size: 12px;
+        max-width: 500px;
+        padding: 10px 20px;
+        letter-spacing: 2px;
+    }
+    
+    .top-search-bar {
+        top: 18px;
+        right: 18px;
+    }
+    
+    .home-search-container {
+        max-width: 280px;
+        padding: 6px 6px 6px 14px;
+    }
+    
+    .search-input-home {
+        font-size: 12px;
+        max-width: 140px;
+    }
+    
+    .search-button-home {
+        padding: 6px 14px;
+        font-size: 11px;
+    }
+    
+    /* 首页内容布局 - 改为单列 */
+    .home-content-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .featured-books-section {
+        order: 1;
+    }
+    
+    .assistant-panel {
+        order: 2;
+        padding: 20px;
+    }
+    
+    .top3-section {
+        gap: 12px;
+        padding: 0 10px;
+    }
+    
+    .top3-card {
+        width: 140px;
+    }
+    
+    .top3-cover {
+        height: 180px;
+    }
+    
+    .top3-title {
+        font-size: 12px;
+    }
+    
+    .rankings-list {
+        padding: 10px;
+    }
+    
+    .ranking-item {
+        padding: 10px 12px;
+    }
+    
+    .rank-book-title {
+        font-size: 13px;
+    }
+    
+    /* 小助手页面 */
+    #assistant.content-section.active {
+        flex-direction: column;
+        padding: 100px 0 0 0;
+        height: auto;
+        min-height: calc(100vh - 80px);
+    }
+    
+    .assistant-container {
+        width: 100%;
+        max-width: none;
+        height: 600px;
+        margin-bottom: 20px;
+    }
+    
+    .history-panel {
+        position: relative;
+        width: 100%;
+        max-width: none;
+        height: auto;
+        min-height: 400px;
+        transform: none;
+        margin-top: 0;
+    }
+    
+    .history-panel.active {
+        transform: none;
+    }
+    
+    /* 学习中心 */
+    .learning-top-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .package-content {
+        padding: 18px;
+    }
+    
+    .package-books {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 15px;
+    }
+    
+    /* 管理员端 */
+    .admin-sidebar {
+        width: 220px;
+    }
+    
+    .admin-main {
+        margin-left: 220px;
+        padding: 30px 25px;
+    }
+    
+    .data-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .charts-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    /* 座位管理 */
+    .seat-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 10px;
+    }
+    
+    .seat-main-content {
+        flex-direction: column;
+    }
+    
+    .seat-left-area {
+        width: 100%;
+    }
+    
+    .seat-right-area {
+        width: 100%;
+        max-width: none;
+    }
+    
+    .monitor-window {
+        height: 300px;
+    }
+}
+
+/* ========================================
+   6. 平板竖屏 (481px - 768px)
+   ======================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+    /* 导航栏 */
+    .sidebar-nav {
+        left: 10px;
+        transform: translateY(-50%) scale(0.9);
+    }
+    
+    .nav-circle {
+        width: 42px;
+        height: 42px;
+    }
+    
+    .nav-circle svg {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .nav-connector {
+        height: 12px;
+    }
+    
+    .logout-circle {
+        width: 38px;
+        height: 38px;
+        margin-top: 15px;
+    }
+    
+    /* 主内容区 */
+    .main-content {
+        padding: 0 25px 40px 25px;
+    }
+    
+    /* 首页Hero区域 */
+    .home-hero {
+        padding: 40px 20px 25px;
+    }
+    
+    .hero-title {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+    
+    .daily-quote {
+        font-size: 11px;
+        max-width: 90%;
+        padding: 10px 18px;
+        letter-spacing: 1.8px;
+        line-height: 1.7;
+    }
+    
+    /* 搜索栏 */
+    .top-search-bar {
+        top: 15px;
+        right: 15px;
+    }
+    
+    .home-search-container {
+        max-width: 260px;
+        padding: 5px 5px 5px 12px;
+    }
+    
+    .search-icon-home {
+        width: 16px;
+        height: 16px;
+        margin-right: 8px;
+    }
+    
+    .search-input-home {
+        font-size: 11px;
+        padding: 6px 8px;
+        max-width: 120px;
+    }
+    
+    .search-button-home {
+        padding: 5px 12px;
+        font-size: 10px;
+    }
+    
+    /* 首页内容网格 */
+    .home-content-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0;
+    }
+    
+    /* 热门推荐区域 */
+    .featured-books-section {
+        padding: 20px 15px;
+    }
+    
+    .section-header-new {
+        margin-bottom: 15px;
+    }
+    
+    .section-title-new {
+        font-size: 18px;
+    }
+    
+    .more-link-new {
+        font-size: 12px;
+    }
+    
+    /* TOP3卡片 */
+    .top3-section {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 0 5px 15px 5px;
+    }
+    
+    .top3-card {
+        width: 130px;
+    }
+    
+    .top3-cover {
+        height: 170px;
+    }
+    
+    .top3-rank-badge {
+        width: 26px;
+        height: 26px;
+        font-size: 13px;
+        top: 8px;
+        right: 8px;
+    }
+    
+    .top3-info {
+        padding: 10px 8px;
+    }
+    
+    .top3-title {
+        font-size: 12px;
+        margin-bottom: 4px;
+    }
+    
+    .top3-author {
+        font-size: 10px;
+    }
+    
+    /* 排名列表 */
+    .rankings-list {
+        padding: 12px 10px;
+    }
+    
+    .rankings-list-header {
+        padding: 0 5px 10px 5px;
+    }
+    
+    .rankings-list-header h4 {
+        font-size: 13px;
+    }
+    
+    .ranking-item {
+        padding: 10px 8px;
+    }
+    
+    .rank-number {
+        width: 28px;
+        height: 28px;
+        font-size: 13px;
+    }
+    
+    .rank-book-title {
+        font-size: 12px;
+    }
+    
+    .rank-book-meta {
+        font-size: 10px;
+    }
+    
+    /* 灵弈助手面板 */
+    .assistant-panel {
+        padding: 18px 15px;
+    }
+    
+    .assistant-panel-header {
+        margin-bottom: 15px;
+    }
+    
+    .assistant-panel-header h3 {
+        font-size: 16px;
+    }
+    
+    .assistant-card {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+    
+    .card-header-mini {
+        margin-bottom: 10px;
+    }
+    
+    .card-header-mini h4 {
+        font-size: 12px;
+    }
+    
+    .message-time {
+        font-size: 9px;
+    }
+    
+    .recommend-message,
+    .notice-message {
+        font-size: 11px;
+    }
+    
+    .book-title-mini {
+        font-size: 11px;
+    }
+    
+    .book-reason {
+        font-size: 9px;
+    }
+    
+    .quick-view-btn {
+        padding: 5px 12px;
+        font-size: 10px;
+    }
+    
+    .expire-item {
+        padding: 8px 10px;
+    }
+    
+    .book-name {
+        font-size: 11px;
+    }
+    
+    .expire-badge {
+        padding: 3px 8px;
+        font-size: 9px;
+    }
+    
+    .view-all-notifications {
+        padding: 10px;
+        font-size: 12px;
+    }
+    
+    /* 小助手页面 */
+    #assistant.content-section.active {
+        flex-direction: column;
+        padding: 80px 0 0 0;
+        height: auto;
+        min-height: calc(100vh - 80px);
+    }
+    
+    .global-title.assistant-position {
+        top: 120px;
+        left: 80px;
+        font-size: 30px;
+        letter-spacing: 8px;
+    }
+    
+    .assistant-container {
+        width: 100%;
+        height: 550px;
+        margin: 0 0 15px 0;
+    }
+    
+    .assistant-header {
+        padding: 15px 18px;
+    }
+    
+    .assistant-avatar {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .assistant-name {
+        font-size: 16px;
+    }
+    
+    .chat-container {
+        height: calc(100% - 75px);
+    }
+    
+    .chat-messages {
+        padding: 15px;
+    }
+    
+    .message-bubble {
+        max-width: 75%;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+    
+    .assistant-avatar-mini {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .user-avatar-chat {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .chat-input-container {
+        padding: 12px 15px;
+    }
+    
+    #chatInput {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+    
+    .send-btn {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .history-panel {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+        transform: none;
+        margin-top: 0;
+    }
+    
+    .history-panel.active {
+        transform: none;
+    }
+    
+    .history-header {
+        padding: 15px 18px;
+    }
+    
+    .history-header h3 {
+        font-size: 15px;
+    }
+    
+    .history-content {
+        padding: 0 15px 15px 15px;
+    }
+    
+    .history-item {
+        padding: 12px;
+    }
+    
+    .history-item-title {
+        font-size: 12px;
+    }
+    
+    .history-item-preview {
+        font-size: 11px;
+    }
+    
+    .history-item-time {
+        font-size: 9px;
+    }
+    
+    /* 学习中心 */
+    .learning-top-section {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    
+    .package-header {
+        padding: 15px 18px;
+    }
+    
+    .package-header h3 {
+        font-size: 16px;
+    }
+    
+    .package-content {
+        padding: 15px;
+    }
+    
+    .package-book-cover {
+        width: 50px;
+        height: 70px;
+    }
+    
+    .package-book-title {
+        font-size: 12px;
+    }
+    
+    .package-book-meta {
+        font-size: 10px;
+    }
+    
+    .courses-title {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+    
+    .course-item {
+        padding: 10px 12px;
+    }
+    
+    .course-name {
+        font-size: 11px;
+    }
+    
+    .plan-header {
+        padding: 15px 18px;
+    }
+    
+    .plan-header h3 {
+        font-size: 16px;
+    }
+    
+    .plan-content {
+        padding: 15px;
+    }
+    
+    .circular-progress svg {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .bookshelf-title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        gap: 12px;
+    }
+    
+    .bookshelf-book-item img {
+        height: 150px;
+    }
+    
+    .bookshelf-book-name {
+        font-size: 11px;
+    }
+    
+    .add-bookshelf-btn {
+        width: 110px;
+        height: 150px;
+    }
+    
+    /* 个人中心 */
+    .profile-card {
+        padding: 25px;
+    }
+    
+    .profile-avatar svg {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .profile-name {
+        font-size: 18px;
+    }
+    
+    .profile-email {
+        font-size: 12px;
+    }
+    
+    .profile-stats {
+        padding: 20px;
+        gap: 25px;
+    }
+    
+    .stat-number {
+        font-size: 24px;
+    }
+    
+    .stat-label {
+        font-size: 11px;
+    }
+    
+    /* 管理员端 */
+    .admin-navbar .nav-container {
+        padding: 0 25px;
+        height: 60px;
+    }
+    
+    .nav-brand {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+    
+    .admin-sidebar {
+        width: 200px;
+    }
+    
+    .admin-link {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+    
+    .admin-main {
+        margin-left: 200px;
+        padding: 25px 20px;
+    }
+    
+    .admin-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .data-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .data-card {
+        padding: 18px;
+    }
+    
+    .data-label {
+        font-size: 11px;
+    }
+    
+    .data-value {
+        font-size: 26px;
+    }
+    
+    .data-change {
+        font-size: 10px;
+    }
+    
+    .charts-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .chart-header {
+        padding: 15px 18px;
+    }
+    
+    .chart-title {
+        font-size: 15px;
+    }
+    
+    /* 座位管理 */
+    .seat-unified-container {
+        padding: 20px 15px;
+    }
+    
+    .seat-main-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .seat-left-area,
+    .seat-right-area {
+        width: 100%;
+    }
+    
+    .seat-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+    }
+    
+    .seat-item {
+        height: 60px;
+    }
+    
+    .monitor-window {
+        height: 250px;
+    }
+    
+    .statistics-compact {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    /* 小助手浮动按钮 */
+    .assistant-fab {
+        width: 54px;
+        height: 54px;
+        bottom: 20px;
+        left: 15px;
+    }
+    
+    .assistant-fab svg {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .fab-badge {
+        font-size: 9px;
+        padding: 2px 5px;
+    }
+    
+    /* 登录页面 */
+    .login-wrapper {
+        max-width: 90%;
+    }
+    
+    .login-container {
+        padding: 35px 30px;
+    }
+    
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+    
+    .platform-name {
+        font-size: 26px;
+        letter-spacing: 7px;
+    }
+    
+    .platform-subtitle {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+    
+    .login-tabs {
+        margin-bottom: 25px;
+    }
+    
+    .tab-btn {
+        padding: 9px 16px;
+        font-size: 13px;
+    }
+    
+    .login-form input {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+    
+    #captchaCanvas {
+        width: 110px;
+        height: 44px;
+    }
+    
+    .refresh-captcha {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .login-btn {
+        padding: 13px;
+        font-size: 13px;
+    }
+    
+    /* 弹窗 */
+    .modal-content {
+        width: 90%;
+        max-width: 500px;
+        padding: 25px;
+    }
+    
+    .study-pack-modal-content {
+        width: 92%;
+        max-height: 85vh;
+    }
+    
+    .study-pack-header {
+        padding: 16px;
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .study-pack-body {
+        padding: 18px 12px;
+    }
+    
+    .section-title-with-line h4 {
+        font-size: 14px;
+    }
+    
+    .study-list-item {
+        padding: 10px 0;
+    }
+    
+    .item-title {
+        font-size: 12px;
+    }
+    
+    .tag,
+    .course-meta-box {
+        font-size: 9px;
+        padding: 3px 7px;
+    }
+}
+
+/* ========================================
+   7. 大型手机 (426px - 480px)
+   ======================================== */
+@media (min-width: 426px) and (max-width: 480px) {
+    .main-content {
+        padding: 0 20px 35px 20px;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+        letter-spacing: 4px;
+    }
+    
+    .daily-quote {
+        font-size: 10px;
+        padding: 8px 15px;
+        letter-spacing: 1.5px;
+    }
+    
+    .sidebar-nav {
+        left: 8px;
+        transform: translateY(-50%) scale(0.85);
+    }
+    
+    .nav-circle {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .top-search-bar {
+        top: 12px;
+        right: 12px;
+    }
+    
+    .home-search-container {
+        max-width: 240px;
+        padding: 4px 4px 4px 10px;
+    }
+    
+    .search-input-home {
+        max-width: 110px;
+        font-size: 10px;
+    }
+    
+    .search-button-home {
+        padding: 4px 10px;
+        font-size: 9px;
+    }
+    
+    .top3-card {
+        width: 120px;
+    }
+    
+    .top3-cover {
+        height: 160px;
+    }
+    
+    .ranking-item {
+        padding: 8px;
+    }
+    
+    .assistant-panel {
+        padding: 15px 12px;
+    }
+    
+    .assistant-card {
+        padding: 10px;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+        gap: 10px;
+    }
+    
+    .seat-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+    }
+}
+
+/* ========================================
+   8. 标准手机 (376px - 425px)
+   ======================================== */
+@media (min-width: 376px) and (max-width: 425px) {
+    /* 导航 */
+    .sidebar-nav {
+        left: 6px;
+        transform: translateY(-50%) scale(0.8);
+    }
+    
+    .nav-circle {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .nav-circle svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .nav-connector {
+        height: 10px;
+    }
+    
+    .logout-circle {
+        width: 35px;
+        height: 35px;
+        margin-top: 12px;
+    }
+    
+    .logout-circle svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    /* 主内容 */
+    .main-content {
+        padding: 0 18px 30px 18px;
+    }
+    
+    /* Hero区域 */
+    .home-hero {
+        padding: 35px 15px 20px;
+    }
+    
+    .hero-title {
+        font-size: 26px;
+        letter-spacing: 3px;
+        margin-bottom: 8px;
+    }
+    
+    .daily-quote {
+        font-size: 9px;
+        max-width: 95%;
+        padding: 8px 12px;
+        letter-spacing: 1.2px;
+        line-height: 1.6;
+    }
+    
+    /* 搜索栏 */
+    .top-search-bar {
+        top: 10px;
+        right: 10px;
+    }
+    
+    .home-search-container {
+        max-width: 220px;
+        padding: 4px 4px 4px 9px;
+    }
+    
+    .search-icon-home {
+        width: 14px;
+        height: 14px;
+        margin-right: 6px;
+    }
+    
+    .search-input-home {
+        font-size: 9px;
+        padding: 5px 6px;
+        max-width: 100px;
+        min-width: 90px;
+    }
+    
+    .search-button-home {
+        padding: 4px 9px;
+        font-size: 9px;
+    }
+    
+    /* 首页网格 */
+    .home-content-grid {
+        gap: 18px;
+    }
+    
+    .featured-books-section {
+        padding: 18px 12px;
+    }
+    
+    .section-title-new {
+        font-size: 16px;
+    }
+    
+    .more-link-new {
+        font-size: 11px;
+    }
+    
+    /* TOP3 */
+    .top3-section {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 0 5px 12px 5px;
+    }
+    
+    .top3-card {
+        width: 110px;
+    }
+    
+    .top3-cover {
+        height: 145px;
+    }
+    
+    .top3-rank-badge {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+        top: 6px;
+        right: 6px;
+    }
+    
+    .top3-info {
+        padding: 8px 6px;
+    }
+    
+    .top3-title {
+        font-size: 11px;
+        margin-bottom: 3px;
+    }
+    
+    .top3-author {
+        font-size: 9px;
+    }
+    
+    /* 排名列表 */
+    .rankings-list {
+        padding: 10px 8px;
+    }
+    
+    .rankings-list-header h4 {
+        font-size: 12px;
+    }
+    
+    .ranking-item {
+        padding: 8px 6px;
+        gap: 8px;
+    }
+    
+    .rank-number {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+    
+    .rank-book-info {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .rank-book-title {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+    
+    .rank-book-meta {
+        font-size: 9px;
+        margin-top: 3px;
+    }
+    
+    /* 助手面板 */
+    .assistant-panel {
+        padding: 15px 10px;
+    }
+    
+    .assistant-panel-header {
+        margin-bottom: 12px;
+    }
+    
+    .assistant-panel-header svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .assistant-panel-header h3 {
+        font-size: 14px;
+    }
+    
+    .assistant-card {
+        padding: 10px 8px;
+        margin-bottom: 10px;
+    }
+    
+    .card-header-mini {
+        margin-bottom: 8px;
+    }
+    
+    .card-header-mini svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .card-header-mini h4 {
+        font-size: 11px;
+    }
+    
+    .message-time {
+        font-size: 8px;
+    }
+    
+    .recommend-message,
+    .notice-message {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+    
+    .recommend-item {
+        gap: 8px;
+    }
+    
+    .study-pack-icon {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .book-title-mini {
+        font-size: 10px;
+    }
+    
+    .book-reason {
+        font-size: 8px;
+    }
+    
+    .quick-view-btn {
+        padding: 4px 10px;
+        font-size: 9px;
+    }
+    
+    .expire-item {
+        padding: 7px 8px;
+    }
+    
+    .book-name {
+        font-size: 10px;
+    }
+    
+    .expire-badge {
+        padding: 2px 6px;
+        font-size: 8px;
+    }
+    
+    .view-all-notifications {
+        padding: 9px;
+        font-size: 11px;
+    }
+    
+    .view-all-notifications svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    /* 小助手页面 */
+    .global-title.assistant-position {
+        top: 110px;
+        left: 70px;
+        font-size: 26px;
+        letter-spacing: 6px;
+    }
+    
+    .assistant-container {
+        height: 500px;
+        margin-bottom: 12px;
+    }
+    
+    .assistant-header {
+        padding: 12px 15px;
+    }
+    
+    .assistant-avatar {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .assistant-name {
+        font-size: 14px;
+    }
+    
+    .assistant-switch-btn {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .new-chat-btn {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .chat-container {
+        height: calc(100% - 70px);
+    }
+    
+    .chat-messages {
+        padding: 12px;
+    }
+    
+    .message-bubble {
+        max-width: 80%;
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+    
+    .assistant-avatar-mini,
+    .user-avatar-chat {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .chat-input-container {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    
+    #chatInput {
+        font-size: 12px;
+        padding: 9px 10px;
+    }
+    
+    .send-btn {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .send-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .history-panel {
+        min-height: 320px;
+    }
+    
+    .history-header {
+        padding: 12px 15px;
+    }
+    
+    .history-header h3 {
+        font-size: 14px;
+    }
+    
+    .history-content {
+        padding: 0 12px 12px 12px;
+    }
+    
+    .history-category-title {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+    
+    .history-item {
+        padding: 10px 8px;
+    }
+    
+    .history-item-title {
+        font-size: 11px;
+    }
+    
+    .history-item-preview {
+        font-size: 10px;
+    }
+    
+    .history-item-time {
+        font-size: 8px;
+    }
+    
+    /* 学习中心 */
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 18px;
+    }
+    
+    .learning-top-section {
+        gap: 15px;
+    }
+    
+    .package-header,
+    .plan-header {
+        padding: 12px 15px;
+    }
+    
+    .package-header h3,
+    .plan-header h3 {
+        font-size: 14px;
+    }
+    
+    .add-plan-btn {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .package-content,
+    .plan-content {
+        padding: 12px;
+    }
+    
+    .package-book-cover {
+        width: 45px;
+        height: 62px;
+    }
+    
+    .package-book-title {
+        font-size: 11px;
+    }
+    
+    .package-book-meta {
+        font-size: 9px;
+    }
+    
+    .add-book-btn {
+        width: 45px;
+        height: 62px;
+    }
+    
+    .courses-title {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+    
+    .course-item {
+        padding: 8px 10px;
+    }
+    
+    .course-play-btn {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .course-name {
+        font-size: 10px;
+    }
+    
+    .plan-label,
+    .progress-label {
+        font-size: 10px;
+    }
+    
+    .plan-name {
+        font-size: 14px;
+    }
+    
+    .circular-progress svg {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .progress-circle {
+        stroke-width: 7;
+    }
+    
+    .circular-progress text {
+        font-size: 20px;
+    }
+    
+    .bookshelf-title {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(95px, 1fr));
+        gap: 10px;
+    }
+    
+    .bookshelf-book-item img {
+        height: 130px;
+    }
+    
+    .bookshelf-book-name {
+        font-size: 10px;
+        padding: 6px 4px;
+    }
+    
+    .add-bookshelf-btn {
+        width: 95px;
+        height: 130px;
+    }
+    
+    .add-bookshelf-btn svg {
+        width: 28px;
+        height: 28px;
+    }
+    
+    /* 个人中心 */
+    .profile-container {
+        padding: 0;
+    }
+    
+    .profile-card {
+        padding: 20px;
+    }
+    
+    .profile-avatar svg {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .profile-name {
+        font-size: 16px;
+    }
+    
+    .profile-email {
+        font-size: 11px;
+    }
+    
+    .profile-stats {
+        flex-direction: row;
+        padding: 18px 12px;
+        gap: 15px;
+    }
+    
+    .stat-number {
+        font-size: 22px;
+    }
+    
+    .stat-label {
+        font-size: 10px;
+    }
+    
+    .profile-settings h3 {
+        font-size: 14px;
+    }
+    
+    .settings-item {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+    
+    /* 管理员端 */
+    .admin-navbar .nav-container {
+        padding: 0 18px;
+        height: 55px;
+    }
+    
+    .nav-brand {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+    
+    .user-avatar-wrapper {
+        width: 34px;
+        height: 34px;
+    }
+    
+    .admin-sidebar {
+        width: 180px;
+        padding: 15px 0;
+    }
+    
+    .admin-link {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+    
+    .admin-link svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .admin-main {
+        margin-left: 180px;
+        padding: 20px 15px;
+    }
+    
+    .admin-title {
+        font-size: 18px;
+        margin-bottom: 18px;
+    }
+    
+    .data-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .data-card {
+        padding: 15px;
+    }
+    
+    .data-icon {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .data-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .data-label {
+        font-size: 10px;
+    }
+    
+    .data-value {
+        font-size: 24px;
+        margin: 6px 0;
+    }
+    
+    .data-change {
+        font-size: 9px;
+    }
+    
+    .charts-section {
+        gap: 18px;
+    }
+    
+    .chart-header {
+        padding: 12px 15px;
+    }
+    
+    .chart-title {
+        font-size: 14px;
+    }
+    
+    .time-filter {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+    
+    .chart-wrapper {
+        padding: 15px 12px;
+        height: 240px;
+    }
+    
+    /* 座位管理 */
+    .seat-unified-container {
+        padding: 18px 12px;
+    }
+    
+    .seat-area-header {
+        margin-bottom: 15px;
+    }
+    
+    .area-name {
+        font-size: 13px;
+    }
+    
+    .seat-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        padding: 12px;
+    }
+    
+    .seat-item {
+        height: 55px;
+    }
+    
+    .seat-pagination {
+        padding: 12px;
+    }
+    
+    .page-info {
+        font-size: 11px;
+    }
+    
+    .seat-legend {
+        padding: 12px;
+        gap: 10px;
+    }
+    
+    .legend-text {
+        font-size: 10px;
+    }
+    
+    .monitor-window {
+        height: 220px;
+        padding: 15px;
+    }
+    
+    .uc-interface-placeholder p {
+        font-size: 11px;
+    }
+    
+    .interface-note {
+        font-size: 9px;
+    }
+    
+    .statistics-compact {
+        padding: 12px;
+    }
+    
+    .stat-row-compact {
+        padding: 8px 10px;
+    }
+    
+    .stat-label {
+        font-size: 11px;
+    }
+    
+    .stat-count {
+        font-size: 16px;
+    }
+    
+    /* 浮动按钮 */
+    .assistant-fab {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        left: 12px;
+    }
+    
+    .assistant-fab svg {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .fab-badge {
+        font-size: 8px;
+        padding: 2px 4px;
+    }
+    
+    /* 登录页面 */
+    .login-wrapper {
+        max-width: 92%;
+    }
+    
+    .login-container {
+        padding: 32px 25px;
+    }
+    
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .platform-name {
+        font-size: 24px;
+        letter-spacing: 6px;
+    }
+    
+    .platform-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+    
+    .login-tabs {
+        margin-bottom: 22px;
+    }
+    
+    .tab-btn {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+    
+    .login-form input {
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+    
+    .captcha-group {
+        flex-wrap: wrap;
+    }
+    
+    .captcha-group input {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+    
+    #captchaCanvas {
+        width: 100px;
+        height: 40px;
+    }
+    
+    .refresh-captcha {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .login-btn {
+        padding: 12px;
+        font-size: 12px;
+    }
+    
+    .hint-text {
+        font-size: 10px;
+    }
+    
+    /* 弹窗 */
+    .modal-content {
+        width: 92%;
+        max-width: 450px;
+        padding: 20px;
+    }
+    
+    .modal-header {
+        margin-bottom: 15px;
+    }
+    
+    .modal-header h3 {
+        font-size: 15px;
+    }
+    
+    .close-modal {
+        font-size: 26px;
+        width: 32px;
+        height: 32px;
+    }
+    
+    .study-pack-modal-content {
+        width: 94%;
+        max-height: 82vh;
+    }
+    
+    .study-pack-header {
+        padding: 14px;
+    }
+    
+    .study-pack-icon-large {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .study-pack-title-wrapper h3 {
+        font-size: 14px;
+    }
+    
+    .join-study-btn {
+        padding: 6px 12px;
+        font-size: 10px;
+    }
+    
+    .study-pack-body {
+        padding: 15px 10px;
+    }
+    
+    .section-title-with-line h4 {
+        font-size: 13px;
+    }
+    
+    .collapse-btn {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .section-content-box {
+        padding: 8px 10px;
+        margin-left: 10px;
+    }
+    
+    .study-list-item {
+        padding: 8px 0;
+        gap: 6px;
+    }
+    
+    .item-title {
+        font-size: 11px;
+    }
+    
+    .tag {
+        font-size: 8px;
+        padding: 2px 6px;
+    }
+    
+    .course-meta-box {
+        font-size: 8px;
+        padding: 3px 6px;
+    }
+    
+    .add-to-shelf-btn {
+        width: 28px;
+        height: 28px;
+        min-width: 28px;
+    }
+    
+    .add-to-shelf-btn svg {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+/* ========================================
+   9. 小型手机 (321px - 375px)
+   ======================================== */
+@media (min-width: 321px) and (max-width: 375px) {
+    /* 基础布局 */
+    .sidebar-nav {
+        left: 5px;
+        transform: translateY(-50%) scale(0.75);
+    }
+    
+    .nav-circle {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .nav-circle svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .nav-connector {
+        height: 8px;
+    }
+    
+    .logout-circle {
+        width: 32px;
+        height: 32px;
+        margin-top: 10px;
+    }
+    
+    .logout-circle svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .main-content {
+        padding: 0 15px 25px 15px;
+    }
+    
+    /* Hero */
+    .home-hero {
+        padding: 30px 12px 18px;
+    }
+    
+    .hero-title {
+        font-size: 24px;
+        letter-spacing: 2.5px;
+        margin-bottom: 6px;
+    }
+    
+    .daily-quote {
+        font-size: 8px;
+        max-width: 98%;
+        padding: 7px 10px;
+        letter-spacing: 1px;
+        line-height: 1.5;
+    }
+    
+    /* 搜索 */
+    .top-search-bar {
+        top: 8px;
+        right: 8px;
+    }
+    
+    .home-search-container {
+        max-width: 200px;
+        padding: 3px 3px 3px 8px;
+    }
+    
+    .search-icon-home {
+        width: 12px;
+        height: 12px;
+        margin-right: 5px;
+    }
+    
+    .search-input-home {
+        font-size: 9px;
+        padding: 4px 5px;
+        max-width: 85px;
+        min-width: 75px;
+    }
+    
+    .search-button-home {
+        padding: 3px 8px;
+        font-size: 8px;
+    }
+    
+    /* 网格 */
+    .home-content-grid {
+        gap: 15px;
+    }
+    
+    .featured-books-section {
+        padding: 15px 10px;
+    }
+    
+    .section-title-new {
+        font-size: 14px;
+    }
+    
+    .more-link-new {
+        font-size: 10px;
+    }
+    
+    /* TOP3 */
+    .top3-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0 5px 10px 5px;
+    }
+    
+    .top3-card {
+        width: 100px;
+    }
+    
+    .top3-cover {
+        height: 130px;
+    }
+    
+    .top3-rank-badge {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+        top: 5px;
+        right: 5px;
+    }
+    
+    .top3-info {
+        padding: 6px 5px;
+    }
+    
+    .top3-title {
+        font-size: 10px;
+        margin-bottom: 2px;
+    }
+    
+    .top3-author {
+        font-size: 8px;
+    }
+    
+    /* 排名 */
+    .rankings-list {
+        padding: 8px 6px;
+    }
+    
+    .rankings-list-header {
+        padding: 0 5px 8px 5px;
+    }
+    
+    .rankings-list-header svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .rankings-list-header h4 {
+        font-size: 11px;
+    }
+    
+    .ranking-item {
+        padding: 7px 5px;
+        gap: 6px;
+    }
+    
+    .rank-number {
+        width: 24px;
+        height: 24px;
+        font-size: 11px;
+    }
+    
+    .rank-book-title {
+        font-size: 10px;
+        line-height: 1.2;
+    }
+    
+    .rank-book-meta {
+        font-size: 8px;
+        margin-top: 2px;
+    }
+    
+    /* 助手面板 */
+    .assistant-panel {
+        padding: 12px 8px;
+    }
+    
+    .assistant-panel-header {
+        margin-bottom: 10px;
+    }
+    
+    .assistant-panel-header svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .assistant-panel-header h3 {
+        font-size: 13px;
+    }
+    
+    .assistant-card {
+        padding: 8px 6px;
+        margin-bottom: 8px;
+    }
+    
+    .card-header-mini {
+        margin-bottom: 6px;
+    }
+    
+    .card-header-mini svg {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .card-header-mini h4 {
+        font-size: 10px;
+    }
+    
+    .message-time {
+        font-size: 7px;
+    }
+    
+    .recommend-message,
+    .notice-message {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+    
+    .recommend-item {
+        gap: 6px;
+    }
+    
+    .study-pack-icon {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .book-title-mini {
+        font-size: 9px;
+    }
+    
+    .book-reason {
+        font-size: 7px;
+    }
+    
+    .quick-view-btn {
+        padding: 3px 8px;
+        font-size: 8px;
+    }
+    
+    .expire-item {
+        padding: 6px 6px;
+    }
+    
+    .book-name {
+        font-size: 9px;
+    }
+    
+    .expire-badge {
+        padding: 2px 5px;
+        font-size: 7px;
+    }
+    
+    .view-all-notifications {
+        padding: 8px;
+        font-size: 10px;
+    }
+    
+    .view-all-notifications svg {
+        width: 12px;
+        height: 12px;
+    }
+    
+    /* 小助手 */
+    .global-title.assistant-position {
+        top: 100px;
+        left: 60px;
+        font-size: 24px;
+        letter-spacing: 5px;
+    }
+    
+    .assistant-container {
+        height: 450px;
+        margin-bottom: 10px;
+    }
+    
+    .assistant-header {
+        padding: 10px 12px;
+    }
+    
+    .assistant-avatar {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .assistant-name {
+        font-size: 13px;
+    }
+    
+    .assistant-switch-btn,
+    .new-chat-btn {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .assistant-switch-btn svg,
+    .new-chat-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .chat-messages {
+        padding: 10px;
+    }
+    
+    .message-bubble {
+        max-width: 85%;
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+    
+    .assistant-avatar-mini,
+    .user-avatar-chat {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .chat-input-container {
+        padding: 8px 10px;
+        gap: 6px;
+    }
+    
+    #chatInput {
+        font-size: 11px;
+        padding: 8px 9px;
+    }
+    
+    .send-btn {
+        width: 34px;
+        height: 34px;
+    }
+    
+    .send-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .history-panel {
+        min-height: 300px;
+    }
+    
+    .history-header {
+        padding: 10px 12px;
+    }
+    
+    .history-header h3 {
+        font-size: 13px;
+    }
+    
+    .history-content {
+        padding: 0 10px 10px 10px;
+    }
+    
+    .history-category-title {
+        padding: 8px 6px;
+        font-size: 11px;
+    }
+    
+    .history-item {
+        padding: 8px 6px;
+    }
+    
+    .history-item-title {
+        font-size: 10px;
+    }
+    
+    .history-item-preview {
+        font-size: 9px;
+    }
+    
+    .history-item-time {
+        font-size: 7px;
+    }
+    
+    /* 学习中心 */
+    .section-title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+    
+    .learning-top-section {
+        gap: 12px;
+    }
+    
+    .package-header,
+    .plan-header {
+        padding: 10px 12px;
+    }
+    
+    .package-header h3,
+    .plan-header h3 {
+        font-size: 13px;
+    }
+    
+    .add-plan-btn {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .add-plan-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .package-content,
+    .plan-content {
+        padding: 10px;
+    }
+    
+    .package-book-cover {
+        width: 40px;
+        height: 55px;
+    }
+    
+    .package-book-title {
+        font-size: 10px;
+    }
+    
+    .package-book-meta {
+        font-size: 8px;
+    }
+    
+    .add-book-btn {
+        width: 40px;
+        height: 55px;
+    }
+    
+    .add-book-btn svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .courses-title {
+        font-size: 10px;
+        margin-bottom: 6px;
+    }
+    
+    .course-item {
+        padding: 7px 8px;
+    }
+    
+    .course-play-btn {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .course-play-btn svg {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .course-name {
+        font-size: 9px;
+    }
+    
+    .plan-label,
+    .progress-label {
+        font-size: 9px;
+    }
+    
+    .plan-name {
+        font-size: 13px;
+    }
+    
+    .circular-progress svg {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .progress-circle {
+        stroke-width: 6;
+    }
+    
+    .circular-progress text {
+        font-size: 18px;
+    }
+    
+    .bookshelf-title {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(85px, 1fr));
+        gap: 8px;
+    }
+    
+    .bookshelf-book-item img {
+        height: 115px;
+    }
+    
+    .bookshelf-book-name {
+        font-size: 9px;
+        padding: 5px 3px;
+    }
+    
+    .add-bookshelf-btn {
+        width: 85px;
+        height: 115px;
+    }
+    
+    .add-bookshelf-btn svg {
+        width: 24px;
+        height: 24px;
+    }
+    
+    /* 个人中心 */
+    .profile-card {
+        padding: 18px;
+    }
+    
+    .profile-avatar svg {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .profile-name {
+        font-size: 15px;
+    }
+    
+    .profile-email {
+        font-size: 10px;
+    }
+    
+    .profile-stats {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 12px;
+    }
+    
+    .stat-item {
+        width: 100%;
+    }
+    
+    .stat-number {
+        font-size: 20px;
+    }
+    
+    .stat-label {
+        font-size: 9px;
+    }
+    
+    .profile-settings h3 {
+        font-size: 13px;
+    }
+    
+    .settings-item {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+    
+    .settings-item svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    /* 管理员 */
+    .admin-navbar .nav-container {
+        padding: 0 15px;
+        height: 50px;
+    }
+    
+    .logo-small {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .nav-brand {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+    
+    .user-avatar-wrapper {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .admin-sidebar {
+        width: 160px;
+        padding: 12px 0;
+    }
+    
+    .admin-link {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+    
+    .admin-link svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .admin-main {
+        margin-left: 160px;
+        padding: 18px 12px;
+    }
+    
+    .admin-title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+    
+    .data-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .data-card {
+        padding: 12px;
+    }
+    
+    .data-icon {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .data-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .data-label {
+        font-size: 9px;
+    }
+    
+    .data-value {
+        font-size: 22px;
+        margin: 5px 0;
+    }
+    
+    .data-change {
+        font-size: 8px;
+    }
+    
+    .charts-section {
+        gap: 15px;
+    }
+    
+    .chart-header {
+        padding: 10px 12px;
+    }
+    
+    .chart-title {
+        font-size: 13px;
+    }
+    
+    .time-filter {
+        padding: 4px 8px;
+        font-size: 9px;
+    }
+    
+    .chart-wrapper {
+        padding: 12px 10px;
+        height: 220px;
+    }
+    
+    /* 座位管理 */
+    .seat-unified-container {
+        padding: 15px 10px;
+    }
+    
+    .seat-area-header {
+        margin-bottom: 12px;
+    }
+    
+    .area-name {
+        font-size: 12px;
+    }
+    
+    .area-switch-btn {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .seat-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        padding: 10px;
+    }
+    
+    .seat-item {
+        height: 50px;
+    }
+    
+    .seat-pagination {
+        padding: 10px;
+        gap: 8px;
+    }
+    
+    .page-btn {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .page-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .page-info {
+        font-size: 10px;
+    }
+    
+    .seat-legend {
+        padding: 10px;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    
+    .legend-color {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .legend-text {
+        font-size: 9px;
+    }
+    
+    .monitor-window {
+        height: 200px;
+        padding: 12px;
+    }
+    
+    .uc-interface-placeholder svg {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .uc-interface-placeholder p {
+        font-size: 10px;
+    }
+    
+    .interface-note {
+        font-size: 8px;
+    }
+    
+    .statistics-compact {
+        padding: 10px;
+        gap: 8px;
+    }
+    
+    .stat-row-compact {
+        padding: 7px 8px;
+    }
+    
+    .stat-color-dot {
+        width: 10px;
+        height: 10px;
+    }
+    
+    .stat-label {
+        font-size: 10px;
+    }
+    
+    .stat-count {
+        font-size: 15px;
+    }
+    
+    /* 浮动按钮 */
+    .assistant-fab {
+        width: 48px;
+        height: 48px;
+        bottom: 15px;
+        left: 10px;
+    }
+    
+    .assistant-fab svg {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .fab-badge {
+        font-size: 7px;
+        padding: 1px 3px;
+    }
+    
+    /* 登录 */
+    .login-wrapper {
+        max-width: 94%;
+    }
+    
+    .login-container {
+        padding: 28px 20px;
+    }
+    
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .platform-name {
+        font-size: 22px;
+        letter-spacing: 5px;
+    }
+    
+    .platform-subtitle {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+    
+    .login-tabs {
+        margin-bottom: 20px;
+    }
+    
+    .tab-btn {
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+    
+    .login-form input {
+        padding: 10px 11px;
+        font-size: 11px;
+    }
+    
+    #captchaCanvas {
+        width: 90px;
+        height: 36px;
+    }
+    
+    .refresh-captcha {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .refresh-captcha svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .login-btn {
+        padding: 11px;
+        font-size: 11px;
+    }
+    
+    .hint-text {
+        font-size: 9px;
+    }
+    
+    /* 弹窗 */
+    .modal-content {
+        width: 94%;
+        max-width: 400px;
+        padding: 18px;
+    }
+    
+    .modal-header h3 {
+        font-size: 14px;
+    }
+    
+    .close-modal {
+        font-size: 24px;
+        width: 30px;
+        height: 30px;
+    }
+    
+    .study-pack-modal-content {
+        width: 95%;
+        max-height: 80vh;
+    }
+    
+    .study-pack-header {
+        padding: 12px;
+    }
+    
+    .study-pack-icon-large {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .study-pack-title-wrapper h3 {
+        font-size: 13px;
+    }
+    
+    .join-study-btn {
+        padding: 5px 10px;
+        font-size: 9px;
+    }
+    
+    .join-study-btn svg {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .study-pack-body {
+        padding: 12px 8px;
+    }
+    
+    .section-title-with-line {
+        margin-bottom: 8px;
+    }
+    
+    .timeline-dot {
+        width: 10px;
+        height: 10px;
+    }
+    
+    .section-title-with-line h4 {
+        font-size: 12px;
+    }
+    
+    .collapse-btn {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .collapse-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .section-content-box {
+        padding: 6px 8px;
+        margin-left: 8px;
+    }
+    
+    .study-list-item {
+        padding: 6px 0;
+        gap: 5px;
+    }
+    
+    .item-title {
+        font-size: 10px;
+    }
+    
+    .tag {
+        font-size: 7px;
+        padding: 2px 5px;
+    }
+    
+    .course-meta-box {
+        font-size: 7px;
+        padding: 2px 5px;
+    }
+    
+    .add-to-shelf-btn {
+        width: 26px;
+        height: 26px;
+        min-width: 26px;
+    }
+    
+    .add-to-shelf-btn svg {
+        width: 11px;
+        height: 11px;
+    }
+    
+    /* Loading */
+    .loading-spinner-container {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .loading-logo {
+        width: 42px;
+        height: 42px;
+    }
+    
+    .loading-text {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+    
+    .loading-progress {
+        width: 200px;
+    }
+}
+
+/* ========================================
+   10. 微型手机 (<= 320px)
+   ======================================== */
+@media (max-width: 320px) {
+    /* 极小屏幕的最小适配 */
+    .sidebar-nav {
+        left: 3px;
+        transform: translateY(-50%) scale(0.7);
+    }
+    
+    .nav-circle {
+        width: 34px;
+        height: 34px;
+    }
+    
+    .nav-circle svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .logout-circle {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .main-content {
+        padding: 0 12px 20px 12px;
+    }
+    
+    .home-hero {
+        padding: 25px 10px 15px;
+    }
+    
+    .hero-title {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+    
+    .daily-quote {
+        font-size: 7px;
+        padding: 6px 8px;
+        letter-spacing: 0.8px;
+    }
+    
+    .top-search-bar {
+        top: 6px;
+        right: 6px;
+    }
+    
+    .home-search-container {
+        max-width: 180px;
+        padding: 2px 2px 2px 6px;
+    }
+    
+    .search-icon-home {
+        width: 11px;
+        height: 11px;
+        margin-right: 4px;
+    }
+    
+    .search-input-home {
+        font-size: 8px;
+        padding: 3px 4px;
+        max-width: 70px;
+        min-width: 60px;
+    }
+    
+    .search-button-home {
+        padding: 3px 6px;
+        font-size: 7px;
+    }
+    
+    .home-content-grid {
+        gap: 12px;
+    }
+    
+    .featured-books-section {
+        padding: 12px 8px;
+    }
+    
+    .section-title-new {
+        font-size: 13px;
+    }
+    
+    .more-link-new {
+        font-size: 9px;
+    }
+    
+    .top3-section {
+        flex-direction: column;
+        gap: 8px;
+        padding: 0 4px 8px 4px;
+    }
+    
+    .top3-card {
+        width: 90px;
+    }
+    
+    .top3-cover {
+        height: 115px;
+    }
+    
+    .top3-rank-badge {
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+    }
+    
+    .top3-info {
+        padding: 5px 4px;
+    }
+    
+    .top3-title {
+        font-size: 9px;
+    }
+    
+    .top3-author {
+        font-size: 7px;
+    }
+    
+    .rankings-list {
+        padding: 6px 4px;
+    }
+    
+    .ranking-item {
+        padding: 6px 4px;
+        gap: 5px;
+    }
+    
+    .rank-number {
+        width: 22px;
+        height: 22px;
+        font-size: 10px;
+    }
+    
+    .rank-book-title {
+        font-size: 9px;
+    }
+    
+    .rank-book-meta {
+        font-size: 7px;
+    }
+    
+    .assistant-panel {
+        padding: 10px 6px;
+    }
+    
+    .assistant-panel-header h3 {
+        font-size: 12px;
+    }
+    
+    .assistant-card {
+        padding: 6px 4px;
+    }
+    
+    .card-header-mini h4 {
+        font-size: 9px;
+    }
+    
+    .recommend-message,
+    .notice-message {
+        font-size: 8px;
+    }
+    
+    .book-title-mini {
+        font-size: 8px;
+    }
+    
+    .quick-view-btn {
+        padding: 2px 6px;
+        font-size: 7px;
+    }
+    
+    .view-all-notifications {
+        padding: 6px;
+        font-size: 9px;
+    }
+    
+    .global-title.assistant-position {
+        top: 90px;
+        left: 50px;
+        font-size: 20px;
+        letter-spacing: 4px;
+    }
+    
+    .assistant-container {
+        height: 400px;
+    }
+    
+    .assistant-header {
+        padding: 8px 10px;
+    }
+    
+    .assistant-avatar {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .assistant-name {
+        font-size: 12px;
+    }
+    
+    .chat-messages {
+        padding: 8px;
+    }
+    
+    .message-bubble {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+    
+    .assistant-avatar-mini,
+    .user-avatar-chat {
+        width: 26px;
+        height: 26px;
+    }
+    
+    #chatInput {
+        font-size: 10px;
+        padding: 7px 8px;
+    }
+    
+    .send-btn {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .history-panel {
+        min-height: 280px;
+    }
+    
+    .history-header {
+        padding: 8px 10px;
+    }
+    
+    .history-header h3 {
+        font-size: 12px;
+    }
+    
+    .history-item {
+        padding: 6px 4px;
+    }
+    
+    .history-item-title {
+        font-size: 9px;
+    }
+    
+    .history-item-preview {
+        font-size: 8px;
+    }
+    
+    .bookshelf-books {
+        grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+        gap: 6px;
+    }
+    
+    .bookshelf-book-item img {
+        height: 100px;
+    }
+    
+    .admin-sidebar {
+        width: 140px;
+    }
+    
+    .admin-main {
+        margin-left: 140px;
+        padding: 15px 10px;
+    }
+    
+    .seat-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4px;
+        padding: 8px;
+    }
+    
+    .seat-item {
+        height: 45px;
+    }
+    
+    .monitor-window {
+        height: 180px;
+    }
+    
+    .assistant-fab {
+        width: 44px;
+        height: 44px;
+        bottom: 12px;
+        left: 8px;
+    }
+    
+    .login-container {
+        padding: 24px 16px;
+    }
+    
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .platform-name {
+        font-size: 20px;
+        letter-spacing: 4px;
+    }
+    
+    .platform-subtitle {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+    
+    .tab-btn {
+        padding: 6px 10px;
+        font-size: 10px;
+    }
+    
+    .login-form input {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+    
+    #captchaCanvas {
+        width: 80px;
+        height: 32px;
+    }
+    
+    .refresh-captcha {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .login-btn {
+        padding: 10px;
+        font-size: 10px;
+    }
+    
+    .study-pack-modal-content {
+        width: 96%;
+    }
+    
+    .loading-spinner-container {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .loading-text {
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   11. 横向模式适配
+   ======================================== */
+@media (max-height: 600px) and (orientation: landscape) {
+    .home-hero {
+        padding: 25px 20px 15px;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .daily-quote {
+        font-size: 10px;
+        padding: 6px 12px;
+    }
+    
+    .top3-section {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .assistant-container {
+        height: 400px;
+    }
+    
+    .learning-top-section {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .circular-progress svg {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .monitor-window {
+        height: 180px;
+    }
+    
+    .login-container {
+        padding: 25px 30px;
+    }
+    
+    .loading-spinner-container {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* ========================================
+   12. 打印样式
+   ======================================== */
+@media print {
+    .sidebar-nav,
+    .top-search-bar,
+    .assistant-fab,
+    .logout-circle,
+    .hamburger,
+    .admin-sidebar,
+    .nav-circle,
+    .assistant-header button,
+    .chat-input-container,
+    button,
+    .modal,
+    .loading-screen {
+        display: none !important;
+    }
+    
+    .main-content {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .content-section {
+        page-break-inside: avoid;
+    }
+    
+    .admin-main {
+        margin-left: 0;
+    }
+    
+    * {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+}
+
+/* ========================================
+   13. 触摸设备优化
+   ======================================== */
+@media (hover: none) and (pointer: coarse) {
+    /* 增大可点击区域 */
+    .nav-circle,
+    .logout-circle,
+    button,
+    a,
+    .tab-btn,
+    .ranking-item,
+    .assistant-card,
+    .course-item,
+    .history-item,
+    .settings-item {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* 移除hover效果，只保留active状态 */
+    .nav-circle:hover,
+    .logout-circle:hover,
+    .login-btn:hover,
+    .search-button-home:hover,
+    button:hover {
+        transform: none;
+    }
+    
+    .nav-circle:active,
+    .logout-circle:active,
+    button:active {
+        transform: scale(0.95);
+    }
+    
+    /* 禁用文本选择 */
+    .nav-circle,
+    .logout-circle,
+    button,
+    .tab-btn,
+    .top3-card,
+    .ranking-item {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+    
+    /* 优化滚动 */
+    .chat-messages,
+    .history-content,
+    .featured-scrollable-content,
+    .bookshelf-books,
+    .seat-grid {
+        -webkit-overflow-scrolling: touch;
+        scroll-behavior: smooth;
+    }
+}
+
+/* ========================================
+   14. 高分辨率屏幕优化
+   ======================================== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    * {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .hero-title,
+    .platform-name,
+    .daily-quote {
+        text-rendering: optimizeLegibility;
+    }
+    
+    img,
+    svg {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* ========================================
+   15. 深色模式适配准备 (可选)
+   ======================================== */
+@media (prefers-color-scheme: dark) {
+    /* 深色模式变量可以在这里定义 */
+    /* 当前系统使用浅色主题，此处仅做预留 */
+}
+
+/* ========================================
+   16. 减少动画模式 (无障碍支持)
+   ======================================== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .loading-ring {
+        animation: none !important;
+    }
+    
+    .logo {
+        animation: none !important;
+    }
+}
+
